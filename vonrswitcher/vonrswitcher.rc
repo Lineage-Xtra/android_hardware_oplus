@@ -1,0 +1,15 @@
+service vonrswitcher /system_ext/bin/vonrswitcher
+    class late_start
+    user radio
+    group radio
+    oneshot
+    disabled
+
+on property:sys.boot_completed=1
+    start vonrswitcher
+
+on property:persist.radio.is_vonr_enabled_0=*
+    start vonrswitcher
+
+on property:persist.radio.is_vonr_enabled_1=*
+    start vonrswitcher

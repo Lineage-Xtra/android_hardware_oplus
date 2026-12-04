@@ -1,0 +1,9 @@
+type vonrswitcher, domain, coredomain;
+type vonrswitcher_exec, exec_type, system_file_type, file_type;
+
+init_daemon_domain(vonrswitcher)
+
+binder_use(vonrswitcher)
+hal_client_domain(vonrswitcher, hal_telephony)
+
+get_prop(vonrswitcher, radio_prop)

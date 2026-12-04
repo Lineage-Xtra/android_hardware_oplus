@@ -1,2 +1,5 @@
 # Horae
 /system_ext/bin/horae    u:object_r:horae_exec:s0
+
+# VoNR switcher
+/system_ext/bin/vonrswitcher    u:object_r:vonrswitcher_exec:s0
